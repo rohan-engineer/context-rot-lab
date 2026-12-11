@@ -1,0 +1,367 @@
+{
+  "num_docs": 36,
+  "num_queries": 40,
+  "budget_levels_docs": [
+    8,
+    16,
+    24,
+    36
+  ],
+  "position_bands": [
+    "start",
+    "early_mid",
+    "deep_mid",
+    "late_mid",
+    "end"
+  ],
+  "strategies": {
+    "full_dump": {
+      "label": "Full Context Dump (Unpruned)",
+      "budgets": {
+        "8": {
+          "docs_in_window": 8,
+          "avg_input_tokens": 850.2,
+          "context_fact_retention": 100.0,
+          "expected_accuracy_pct": 99.2,
+          "deep_mid_accuracy_pct": 99.0,
+          "band_accuracy_pct": {
+            "start": 99.5,
+            "early_mid": 99.0,
+            "deep_mid": 99.0,
+            "late_mid": 99.0,
+            "end": 99.5
+          },
+          "cost_per_1k_calls_usd": 2.126,
+          "est_latency_ms": 215.7
+        },
+        "16": {
+          "docs_in_window": 16,
+          "avg_input_tokens": 1700.2,
+          "context_fact_retention": 100.0,
+          "expected_accuracy_pct": 96.73,
+          "deep_mid_accuracy_pct": 93.31,
+          "band_accuracy_pct": {
+            "start": 99.5,
+            "early_mid": 95.67,
+            "deep_mid": 93.31,
+            "late_mid": 95.67,
+            "end": 99.5
+          },
+          "cost_per_1k_calls_usd": 4.25,
+          "est_latency_ms": 251.4
+        },
+        "24": {
+          "docs_in_window": 24,
+          "avg_input_tokens": 2548.8,
+          "context_fact_retention": 100.0,
+          "expected_accuracy_pct": 93.22,
+          "deep_mid_accuracy_pct": 85.16,
+          "band_accuracy_pct": {
+            "start": 99.09,
+            "early_mid": 91.17,
+            "deep_mid": 85.16,
+            "late_mid": 91.18,
+            "end": 99.5
+          },
+          "cost_per_1k_calls_usd": 6.372,
+          "est_latency_ms": 287.1
+        },
+        "36": {
+          "docs_in_window": 36,
+          "avg_input_tokens": 3828,
+          "context_fact_retention": 100.0,
+          "expected_accuracy_pct": 87.74,
+          "deep_mid_accuracy_pct": 72.87,
+          "band_accuracy_pct": {
+            "start": 97.41,
+            "early_mid": 84.52,
+            "deep_mid": 72.87,
+            "late_mid": 84.52,
+            "end": 99.41
+          },
+          "cost_per_1k_calls_usd": 9.57,
+          "est_latency_ms": 340.8,
+          "token_savings_pct": 0.0
+        }
+      },
+      "at_max_budget": {
+        "docs_in_window": 36,
+        "avg_input_tokens": 3828,
+        "context_fact_retention": 100.0,
+        "expected_accuracy_pct": 87.74,
+        "deep_mid_accuracy_pct": 72.87,
+        "band_accuracy_pct": {
+          "start": 97.41,
+          "early_mid": 84.52,
+          "deep_mid": 72.87,
+          "late_mid": 84.52,
+          "end": 99.41
+        },
+        "cost_per_1k_calls_usd": 9.57,
+        "est_latency_ms": 340.8,
+        "token_savings_pct": 0.0
+      }
+    },
+    "prefix_truncate": {
+      "label": "Naive Prefix Truncate (35%)",
+      "budgets": {
+        "8": {
+          "docs_in_window": 8,
+          "avg_input_tokens": 319.9,
+          "context_fact_retention": 40.0,
+          "expected_accuracy_pct": 39.8,
+          "deep_mid_accuracy_pct": 0.0,
+          "band_accuracy_pct": {
+            "start": 99.5,
+            "early_mid": 0.0,
+            "deep_mid": 0.0,
+            "late_mid": 0.0,
+            "end": 99.5
+          },
+          "cost_per_1k_calls_usd": 0.8,
+          "est_latency_ms": 193.4
+        },
+        "16": {
+          "docs_in_window": 16,
+          "avg_input_tokens": 637.2,
+          "context_fact_retention": 40.0,
+          "expected_accuracy_pct": 39.8,
+          "deep_mid_accuracy_pct": 0.0,
+          "band_accuracy_pct": {
+            "start": 99.5,
+            "early_mid": 0.0,
+            "deep_mid": 0.0,
+            "late_mid": 0.0,
+            "end": 99.5
+          },
+          "cost_per_1k_calls_usd": 1.593,
+          "est_latency_ms": 206.8
+        },
+        "24": {
+          "docs_in_window": 24,
+          "avg_input_tokens": 849.8,
+          "context_fact_retention": 40.0,
+          "expected_accuracy_pct": 39.8,
+          "deep_mid_accuracy_pct": 0.0,
+          "band_accuracy_pct": {
+            "start": 99.5,
+            "early_mid": 0.0,
+            "deep_mid": 0.0,
+            "late_mid": 0.0,
+            "end": 99.5
+          },
+          "cost_per_1k_calls_usd": 2.124,
+          "est_latency_ms": 215.7
+        },
+        "36": {
+          "docs_in_window": 36,
+          "avg_input_tokens": 1383.0,
+          "context_fact_retention": 40.0,
+          "expected_accuracy_pct": 39.8,
+          "deep_mid_accuracy_pct": 0.0,
+          "band_accuracy_pct": {
+            "start": 99.5,
+            "early_mid": 0.0,
+            "deep_mid": 0.0,
+            "late_mid": 0.0,
+            "end": 99.5
+          },
+          "cost_per_1k_calls_usd": 3.458,
+          "est_latency_ms": 238.1,
+          "token_savings_pct": 63.87
+        }
+      },
+      "at_max_budget": {
+        "docs_in_window": 36,
+        "avg_input_tokens": 1383.0,
+        "context_fact_retention": 40.0,
+        "expected_accuracy_pct": 39.8,
+        "deep_mid_accuracy_pct": 0.0,
+        "band_accuracy_pct": {
+          "start": 99.5,
+          "early_mid": 0.0,
+          "deep_mid": 0.0,
+          "late_mid": 0.0,
+          "end": 99.5
+        },
+        "cost_per_1k_calls_usd": 3.458,
+        "est_latency_ms": 238.1,
+        "token_savings_pct": 63.87
+      }
+    },
+    "bm25_topk": {
+      "label": "BM25 Top-K Chunks",
+      "budgets": {
+        "8": {
+          "docs_in_window": 8,
+          "avg_input_tokens": 530.4,
+          "context_fact_retention": 100.0,
+          "expected_accuracy_pct": 99.5,
+          "deep_mid_accuracy_pct": 99.5,
+          "band_accuracy_pct": {
+            "start": 99.5,
+            "early_mid": 99.5,
+            "deep_mid": 99.5,
+            "late_mid": 99.5,
+            "end": 99.5
+          },
+          "cost_per_1k_calls_usd": 1.326,
+          "est_latency_ms": 202.3
+        },
+        "16": {
+          "docs_in_window": 16,
+          "avg_input_tokens": 530.0,
+          "context_fact_retention": 100.0,
+          "expected_accuracy_pct": 99.5,
+          "deep_mid_accuracy_pct": 99.5,
+          "band_accuracy_pct": {
+            "start": 99.5,
+            "early_mid": 99.5,
+            "deep_mid": 99.5,
+            "late_mid": 99.5,
+            "end": 99.5
+          },
+          "cost_per_1k_calls_usd": 1.325,
+          "est_latency_ms": 202.3
+        },
+        "24": {
+          "docs_in_window": 24,
+          "avg_input_tokens": 531.5,
+          "context_fact_retention": 100.0,
+          "expected_accuracy_pct": 99.5,
+          "deep_mid_accuracy_pct": 99.5,
+          "band_accuracy_pct": {
+            "start": 99.5,
+            "early_mid": 99.5,
+            "deep_mid": 99.5,
+            "late_mid": 99.5,
+            "end": 99.5
+          },
+          "cost_per_1k_calls_usd": 1.329,
+          "est_latency_ms": 202.3
+        },
+        "36": {
+          "docs_in_window": 36,
+          "avg_input_tokens": 530.2,
+          "context_fact_retention": 100.0,
+          "expected_accuracy_pct": 99.5,
+          "deep_mid_accuracy_pct": 99.5,
+          "band_accuracy_pct": {
+            "start": 99.5,
+            "early_mid": 99.5,
+            "deep_mid": 99.5,
+            "late_mid": 99.5,
+            "end": 99.5
+          },
+          "cost_per_1k_calls_usd": 1.326,
+          "est_latency_ms": 202.3,
+          "token_savings_pct": 86.15
+        }
+      },
+      "at_max_budget": {
+        "docs_in_window": 36,
+        "avg_input_tokens": 530.2,
+        "context_fact_retention": 100.0,
+        "expected_accuracy_pct": 99.5,
+        "deep_mid_accuracy_pct": 99.5,
+        "band_accuracy_pct": {
+          "start": 99.5,
+          "early_mid": 99.5,
+          "deep_mid": 99.5,
+          "late_mid": 99.5,
+          "end": 99.5
+        },
+        "cost_per_1k_calls_usd": 1.326,
+        "est_latency_ms": 202.3,
+        "token_savings_pct": 86.15
+      }
+    },
+    "context_trim": {
+      "label": "ContextTrim (BM25 + Sentence Prune + Edge Anchor)",
+      "budgets": {
+        "8": {
+          "docs_in_window": 8,
+          "avg_input_tokens": 141.9,
+          "context_fact_retention": 100.0,
+          "expected_accuracy_pct": 99.5,
+          "deep_mid_accuracy_pct": 99.5,
+          "band_accuracy_pct": {
+            "start": 99.5,
+            "early_mid": 99.5,
+            "deep_mid": 99.5,
+            "late_mid": 99.5,
+            "end": 99.5
+          },
+          "cost_per_1k_calls_usd": 0.355,
+          "est_latency_ms": 186.0
+        },
+        "16": {
+          "docs_in_window": 16,
+          "avg_input_tokens": 137.9,
+          "context_fact_retention": 100.0,
+          "expected_accuracy_pct": 99.5,
+          "deep_mid_accuracy_pct": 99.5,
+          "band_accuracy_pct": {
+            "start": 99.5,
+            "early_mid": 99.5,
+            "deep_mid": 99.5,
+            "late_mid": 99.5,
+            "end": 99.5
+          },
+          "cost_per_1k_calls_usd": 0.345,
+          "est_latency_ms": 185.8
+        },
+        "24": {
+          "docs_in_window": 24,
+          "avg_input_tokens": 135.4,
+          "context_fact_retention": 100.0,
+          "expected_accuracy_pct": 99.5,
+          "deep_mid_accuracy_pct": 99.5,
+          "band_accuracy_pct": {
+            "start": 99.5,
+            "early_mid": 99.5,
+            "deep_mid": 99.5,
+            "late_mid": 99.5,
+            "end": 99.5
+          },
+          "cost_per_1k_calls_usd": 0.338,
+          "est_latency_ms": 185.7
+        },
+        "36": {
+          "docs_in_window": 36,
+          "avg_input_tokens": 133,
+          "context_fact_retention": 100.0,
+          "expected_accuracy_pct": 99.5,
+          "deep_mid_accuracy_pct": 99.5,
+          "band_accuracy_pct": {
+            "start": 99.5,
+            "early_mid": 99.5,
+            "deep_mid": 99.5,
+            "late_mid": 99.5,
+            "end": 99.5
+          },
+          "cost_per_1k_calls_usd": 0.333,
+          "est_latency_ms": 185.6,
+          "token_savings_pct": 96.53
+        }
+      },
+      "at_max_budget": {
+        "docs_in_window": 36,
+        "avg_input_tokens": 133,
+        "context_fact_retention": 100.0,
+        "expected_accuracy_pct": 99.5,
+        "deep_mid_accuracy_pct": 99.5,
+        "band_accuracy_pct": {
+          "start": 99.5,
+          "early_mid": 99.5,
+          "deep_mid": 99.5,
+          "late_mid": 99.5,
+          "end": 99.5
+        },
+        "cost_per_1k_calls_usd": 0.333,
+        "est_latency_ms": 185.6,
+        "token_savings_pct": 96.53
+      }
+    }
+  }
+}
